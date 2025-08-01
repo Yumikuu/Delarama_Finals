@@ -1,0 +1,89 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.calendar-container{
+align-items: center;
+ 
+
+}
+.flex-column {
+  display: flex;
+  flex-direction: column;
+}
+
+.justify-between {
+  justify-content: space-between;
+}
+
+.align-center {
+  align-items: center;
+}
+
+.gap-10 {
+  gap: 10px;
+}
+
+.flex {
+  display: flex;
+}
+
+.flex-center {
+  justify-content: center;
+  align-items: center;
+}
+
+.flex-between {
+  justify-content: space-between;
+  align-items: center;
+}
+.img1{
+  position: relative;
+  left: 3em;
+}
+.img2{
+  position: relative;
+  right: 3em;
+}
+.numba{
+  position: relative;
+  bottom: 11em;
+  left: 3.4em;
+}
+.bottom-nav{
+ position: relative;
+ bottom: 12em;
+}
+.addbtn{
+  position: relative;
+  bottom: 20em;
+  left: 8.2em;
+}
+.bottom-nav img {
+  position: relative;
+  top: 0.5em;
+}
+  .task-title{
+    position: relative;
+    left: 3em;
+  }
+  .task-time{
+    position: relative;
+    left: 3.6em;
+  }
+  .redcircle{
+    position: relative;
+    bottom: 26.4em;
+  }
+  .greencircle{
+    position: relative;
+    bottom: 22em;
+    right: 2.4em
+  }
+  .purplecircle{
+    position: relative;
+    bottom: 17.8em;
+    right: 4.8em;
+  }

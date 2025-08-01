@@ -1,0 +1,91 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.profile-page{
+  align-items: center;
+}
+.cat-icon{
+  position: relative;
+  top: 2.3em;
+  right: 8em;
+}
+.profile-header{
+  position: relative;
+  right: 2em;
+  bottom: 2em;
+}
+.user-avatar{
+  position: relative;
+  bottom: 7.7em;
+  right: 1.2em;
+}
+.profile-header h1{
+  position: relative;
+  right: 0.3em;
+  bottom: 1em;
+
+}.username-box {
+  display: flex;
+  align-items: center;
+  position: relative;
+  bottom: 7.4em;
+  right: 1.5em;
+}
+.profile-box{
+  position: relative;
+  bottom: 8em;
+}
+.arrow{
+ position: relative;
+ left: 7em;
+}
+/* .arrow1{
+ position: relative;
+ left: 6em;
+}
+.arrow2{
+ position: relative;
+ left: 6em;
+}
+.arrow3{
+ position: relative;
+ left: 6em;
+}
+.arrow4{
+ position: relative;
+ left: 6em;
+} */
+.setting-btn2{
+  position: relative;
+  top: 1.8em;
+}
+.setting-btn1{
+  position: relative;
+  top: 2.4em;
+}
+.setting-btn3{
+  position: relative;
+  top: 1.2em;
+}
+.logout-btn{
+
+  position: relative;
+  top: 3em;
+  left: 2.5em;
+}
+.bottom-nav{
+ position: relative;
+ bottom: 5em;
+}
+.addbtn{
+  position: relative;
+  bottom: 12.9em;
+  left: 8.2em;
+}
+.bottom-nav img {
+  position: relative;
+  top: 0.5em;
+}

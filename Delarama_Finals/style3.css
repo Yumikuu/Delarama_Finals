@@ -1,0 +1,223 @@
+
+body {
+  background: #fceae8;
+  font-family: 'Segoe UI', sans-serif;
+  min-height: 100vh;
+}
+
+.container {
+  width: 100%;
+  max-width: 400px;
+  background: #FAEEE7;
+  border-radius: 12px;
+  padding: 2rem;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  height: 1000px;
+  
+}
+
+header.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.profile {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.greet {
+  font-size: 14px;
+  font-weight: 400;
+  color: black;
+  margin: 0;
+ 
+}
+
+.username {
+  font-weight: bold;
+  font-size: 24px;
+  color: #33272A;
+  margin: 0;
+}
+
+.header-icons img {
+  width: 37px;
+  margin-left: 10px;
+}
+
+.task-count {
+  margin: 20px 0 10px;
+  font-weight: bold;
+  font-size: 20px;
+}
+
+.calendar {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.day {
+  background: #FFC6C7;
+  color: #33272A;
+  width: 40px;
+  height: 60px;
+  padding: 10px;
+  text-align: center;
+  border-radius: 10px;
+  width: 40px;
+  font-size: 0.75rem;
+}
+
+.day span {
+  font-weight: bold;
+  font-size: 1rem;
+}
+
+.day.active {
+  background: #FF8BA7;
+  color: white;
+}
+
+.section {
+  margin-bottom: 25px;
+}
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.section-header a {
+  font-size: 13px;
+  text-decoration: none;
+  color: black;
+  font-family: inter;
+  font-weight:400;
+  
+}
+.all{
+  font-size: 13px;
+  text-decoration: none;
+  color: black;
+  font-family: inter;
+  font-weight:400;
+}
+
+
+
+.card {
+  padding: 15px;
+  border-radius: 12px;
+  flex: 1;
+  font-size: 0.8rem;
+  height: 100px;
+}
+
+.card h4 {
+  margin: 5px 0;
+  font-size: 20px;
+  font-weight: bold;
+  color: #33272A;
+
+}
+.crochet{ 
+  font-weight: bold;
+  font-size: 20px;
+  color: #33272A;
+}
+.study{
+font-weight: bold;
+  font-size: 20px;
+  color: #33272A;
+}
+.meeting{
+  font-weight: bold;
+  font-size: 20px;
+  color: white;
+}
+.order{
+  font-weight: bold;
+  font-size: 20px;
+  color: white;
+}
+
+.tag {
+  font-size: 0.7rem;
+  opacity: 0.6;
+  margin: 0;
+}
+
+
+.date {
+  font-size: 0.7rem;
+  opacity: 0.6;
+  margin-top: 10px;
+}
+
+.light-pink {
+  background: #FFD8D7;
+  border: 1px solid #33272A;
+}
+
+.pink {
+  background: #FF8DA9;
+  color: white;
+   border: 1px solid #33272A;
+}
+
+.progress {
+  background: #fff;
+  height: 5px;
+  border-radius: 5px;
+  margin: 5px 0;
+  position: relative;
+}
+
+.bar {
+  height: 100%;
+  background: #3c3c3c;
+  border-radius: 5px;
+}
+
+.pet-card {
+  background: #C3F0CA;
+  border-radius: 12px;
+  padding: 30px;
+  text-align: center;
+  margin-bottom: 20px;
+  height: 120px;
+  
+}
+
+.pet-card img {
+  width: 100px;
+  width: 196px;
+  height: 168px;
+}
+
+.bottom-nav {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  background: #3c3c3c;
+  border-radius: 20px;
+  padding: 10px 0;
+  height: 70px;
+}
+
+.bottom-nav img {
+  width: 40px;
+}
+.house{
+  width: 40px;
+}
+.addbtn{
+  width: 75px;
+}

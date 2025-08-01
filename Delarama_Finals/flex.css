@@ -1,0 +1,79 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.logo-section {
+  display: flex;
+}
+
+.logo {
+  display: flex;
+}
+
+.pet-img {
+  display: flex;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.user {
+  display: flex;
+  align-items: center;
+}
+
+.password {
+  display: flex;
+  align-items: center;
+}
+
+.options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+  right: 0.4em;
+}
+.options p{
+    position: relative;
+    bottom: 4.8em;
+    right: 3em; 
+}
+.pass{
+position: relative;
+left: -1em;
+}
+
+.checkbox{
+    position: relative;
+    bottom: 3.7em;
+    left: 1.4em;
+}
+.login-btn,
+.google-btn {
+     display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+   left: 0.7em;
+}
+
+.google-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.signup{
+    display: flex;
+     align-items: center;
+  justify-content: center;
+  position: relative;
+    bottom: 1em;
+}

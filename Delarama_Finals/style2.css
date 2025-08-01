@@ -1,0 +1,107 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #fceae8;
+  font-family: 'Segoe UI', sans-serif;
+  min-height: 100vh;
+}
+
+
+.container {
+  width: 100%;
+  max-width: 400px;
+  height: 700px;
+  background: #FAEEE7;
+  border-radius: 12px;
+  padding: 2rem;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+h1 {
+  font-size: 32px;
+  font-weight: 800;
+  font-family: inter;
+  margin-top: 0;
+  color: #33272A;
+}
+.pet-img {
+  width: 129px;
+  height: 106px;
+  margin-bottom: 20px;
+}
+.username{
+  color: #B2B2B2;
+ position: relative;
+  background: white;
+  border: 1.5px solid #33272A;
+  border-radius: 10px;
+  padding: 0.5rem 0.75rem;
+  margin-top: 1px;
+  width: 316px;
+  height: 60px;
+}
+.email{
+   color: #B2B2B2;
+ position: relative;
+  background: white;
+  border: 1.5px solid #33272A;
+  border-radius: 10px;
+  padding: 0.5rem 0.75rem;
+  width: 316px;
+  height: 60px;
+}
+.pass{
+   color: #B2B2B2;
+ position: relative;
+  background: white;
+  border: 1.5px solid #33272A;
+  border-radius: 10px;
+  padding: 0.5rem 0.75rem;
+  width: 316px;
+  height: 60px;
+}
+
+
+.eye-icon {
+  width: 24px;
+  transform: translateY(-50%);
+  cursor: pointer;
+}
+.check label{
+  font-family: inter;
+  font-size: 13px;
+  font-weight: light;
+  color: #33272A;
+}
+
+.circle {
+  width: 26px;
+  height: 24px;
+}
+.signup-btn {
+  background-color: #FF8BA7;
+  color: #33272A;
+  border: 1px solid #33272A;
+  border-radius: 10px;
+  padding: 10px;
+  font-weight: bold;
+  text-decoration: none;
+  cursor: pointer;
+  margin-top: 10px;
+  width: 200px;
+  height: 55px;
+}
+.login-link {
+  text-align: center;
+  margin-top: 10px;
+  font-size: 12px;
+}
+.login-link a {
+  text-decoration: none;
+  font-weight: bold;
+  color: black;
+}

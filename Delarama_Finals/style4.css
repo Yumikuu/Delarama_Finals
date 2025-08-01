@@ -1,0 +1,158 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+   background: #fceae8;
+  font-family: 'Segoe UI', sans-serif;
+  min-height: 100vh;
+}
+
+.calendar-container {
+  width: 100%;
+  max-width: 400px;
+  background: #FAEEE7;
+  border-radius: 12px;
+  padding: 2rem;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  height: 865px;
+}
+
+.calendar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: bold;
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+}
+
+
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 6px;
+  text-align: center;
+  font-family: inter;
+  font-weight: 500;
+  font-size: 0.85rem;
+  margin-bottom: 1rem;
+}
+.weeks{
+  font-size: 24px;
+}
+.numba{
+  width: 25px;
+}
+
+.calendar-grid div {
+  padding: 10px;
+
+  border-radius: 10px;
+}
+
+.today {
+  
+  border-radius: 50%;
+  color: #33272A;
+}
+
+.marked::after {
+  
+  display: block;
+  font-size: 10px;
+  color: #ff659b;
+  margin-top: 2px;
+}
+
+.inactive {
+  opacity: 0.3;
+}
+
+.today-section {
+  background: #FFC6C7;
+  border: 3px solid #33272A;
+   border-bottom: none;
+  padding: 1rem;
+  border-radius: 20px;
+  margin-bottom: 1rem;
+  position: relative;
+  right: 2em;
+  bottom: 2em;
+  width: 400px;
+  height: 500px;
+}
+
+.today-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+  
+}
+.today-header h3{
+  font-size: 40px;
+  color: #33272A;
+}
+
+.today-header img {
+  width: 104px;
+  height: 86px;
+}
+
+.task-card {
+  background: #FF8BA7;
+  margin: 0.5rem 0;
+  padding: 0.6rem;
+  border-radius: 20px;
+  border: 2px solid black;
+  box-shadow: 2px 2px 5px #d898a4;
+}
+
+.task-title {
+  font-size: 1rem;
+  font-weight: light;
+  font-family: inter;
+}
+
+.task-time {
+  font-size: 0.8rem;
+  opacity: 0.7;
+}
+
+.task-card.green {
+  background: #FF8BA7;
+}
+
+.task-card.purple {
+  background: #FF8BA7;
+}
+
+
+
+.bottom-nav {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  background: #3c3c3c;
+  border-radius: 20px;
+  padding: 10px 0;
+  height: 80px;
+}
+
+
+.nav-bar img {
+  width: 25px;
+  height: 25px;
+}
+
+.add-btn {
+  background: #f993b4;
+  color: white;
+  font-size: 1.5rem;
+  padding: 0.4rem 1rem;
+  border-radius: 50%;
+  font-weight: bold;
+}

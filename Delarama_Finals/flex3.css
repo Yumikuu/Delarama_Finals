@@ -1,0 +1,130 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.flex-column {
+  display: flex;
+  flex-direction: column;
+}
+
+.justify-between {
+  justify-content: space-between;
+}
+
+.align-center {
+  align-items: center;
+}
+
+.gap-10 {
+  gap: 10px;
+}
+.pet-card img {
+  position: relative;
+  bottom: 2em;
+}
+.pet-card{
+  position: relative;
+  bottom: 4em;
+}
+.circle2{
+  position: relative;
+  left: 11.5em;
+  bottom: 9em;
+}
+.circle1{
+  position: relative;
+  left: 11.5em;
+  bottom: 11em;
+}
+.day span{
+  display: flex;
+  justify-content: center;
+align-items: center;
+position: relative;
+top: 0.5em;
+}
+.section-header{
+  position: relative;
+  bottom: 1em;
+}
+.prog{
+  position: relative;
+  bottom: 2em;
+}
+.all{
+  position: relative;
+  bottom: 2em;
+}
+
+.section-header a {
+  position: relative;
+  top: 2em;
+}
+.card-row {
+  display: flex;
+  gap: 10px;
+  position: relative;
+  bottom: em;
+}
+.card-row2 {
+  display: flex;
+  gap: 10px;
+  position: relative;
+  bottom: 2em;
+}
+.card{
+  position: relative;
+  bottom: 3em;
+}
+.date1{
+  position: relative;
+bottom: 0em;
+}
+.date2{
+  position: relative;
+bottom: 2em;
+}
+.date3{
+  position: relative;
+bottom: 1em;
+}
+.date4{
+  position: relative;
+bottom: 1em;
+}
+.card h4{
+  position: relative;
+  top: 1em;
+}
+.meeting{
+  position: relative;
+  bottom: 0.5em;
+}
+.progress{
+  position: relative;
+  bottom: 1em;
+}
+.percent{
+  position: relative;
+  left: 11em;
+  bottom: 3.3em;
+}
+.percent1{
+  position: relative;
+  left: 11em;
+  bottom: 3.3em;
+}
+.bottom-nav{
+ position: relative;
+ bottom: 1em;
+}
+.addbtn{
+  position: relative;
+  bottom: 9.4em;
+  left: 10.2em;
+}
+.bottom-nav img {
+  position: relative;
+  top: 0.5em;}
