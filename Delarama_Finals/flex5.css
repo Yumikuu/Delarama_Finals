@@ -42,22 +42,27 @@ body {
  position: relative;
  left: 7em;
 }
-/* .arrow1{
+.arrow1{
  position: relative;
  left: 6em;
 }
 .arrow2{
  position: relative;
- left: 6em;
+ left: 7em;
 }
 .arrow3{
  position: relative;
- left: 6em;
+ left: 2.2em;
 }
 .arrow4{
  position: relative;
- left: 6em;
-} */
+ left: 3.7em;
+} 
+.arrow5{
+ position: relative;
+ left: 1.7em;
+} 
+
 .setting-btn2{
   position: relative;
   top: 1.8em;
